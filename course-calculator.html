@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Course &amp; Membership Platform Fee Calculator</title>
+<meta name="description" content="Free calculator: compare what you keep after fees on systeme.io, Teachable, Kajabi, Podia, Thinkific and Skool — plan prices, platform transaction fees and card processing for courses and memberships. Verified December 2026.">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Course &amp; Membership Platform Fee Calculator">
+<meta property="og:description" content="Compare monthly net payout across 18 course and membership plans on systeme.io, Teachable, Kajabi, Podia, Thinkific and Skool. Fees verified December 2026.">
+<meta property="og:url" content="https://creator-fee-calculator.vercel.app/course-calculator">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://creator-fee-calculator.vercel.app/course-calculator">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Course & Membership Platform Fee Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Compare monthly net payout after plan fees, platform transaction fees and card processing across systeme.io, Teachable, Kajabi, Podia, Thinkific and Skool for online courses and memberships."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which course platform keeps the most of my sales?","acceptedAnswer":{"@type":"Answer","text":"It depends on your price, volume and plan. systeme.io charges a 0% platform transaction fee on every plan, including the Free plan, so you only pay Stripe or PayPal processing (2.9% + $0.30 for US domestic cards). Kajabi also takes 0% revenue share, but its plans start at $179/mo. Teachable's Starter plan ($39/mo) charges 7.5% on every sale, while its Builder and Growth plans ($89 and $189/mo) charge 0%. Podia's Mover plan ($49/mo) charges 5%, while Shaker and Earthquaker charge 0%. Skool's Hobby plan ($9/mo) charges 10% + $0.30 per transaction and Pro ($99/mo) charges 2.9% + $0.30 (3.9% above $900). Thinkific charges no platform fee, but its plans start at $109/mo. Enter your numbers in the calculator above to see the ranking for your price and volume."}},{"@type":"Question","name":"Do these fees include card processing?","acceptedAnswer":{"@type":"Answer","text":"For Skool, yes: its 10% + $0.30 (Hobby) and 2.9% + $0.30 (Pro) transaction fees already include payment processing. For the other platforms the calculator adds card processing on top. systeme.io passes through your own Stripe or PayPal rate, modeled at Stripe's standard US rate of 2.9% + $0.30 per domestic card plus 1.5% for international cards. Teachable Payments charges 2.9% + $0.30 for US domestic cards and 4.4% + $0.30 for international cards. Kajabi Payments charges 2.9% + $0.30 on Basic, 2.8% + $0.30 on Growth and 2.7% + $0.30 on Pro (4.4%, 4.3% and 4.2% + $0.30 for international cards). Podia uses Stripe or PayPal at 2.9% + $0.30. Thinkific Payments charges 2.9% + $0.30, with 1.5% extra for international cards."}},{"@type":"Question","name":"How does annual billing change the comparison?","acceptedAnswer":{"@type":"Answer","text":"The 'Annual - billed yearly' toggle uses each vendor's per-month price when you pay for a full year up front: systeme.io Startup $170/yr ($14.17/mo) instead of $17, Teachable Starter $29/mo ($348/yr) instead of $39, Kajabi Basic $143/mo ($1,716/yr) instead of $179, Podia Mover $42/mo ($504/yr) instead of $49, Thinkific Start $82/mo ($978/yr) instead of $109, and Skool Hobby $7.50/mo ($90/yr) instead of $9. Annual plans are billed for the whole year at once. Transaction and processing fees do not change."}},{"@type":"Question","name":"What changes for a recurring membership?","acceptedAnswer":{"@type":"Answer","text":"Three platforms charge a documented subscription surcharge on recurring payments: Kajabi and Teachable's Standard bundle add 0.7% per recurring transaction, and Thinkific Payments adds 0.7% for subscriptions and payment plans. Skool's fee is all-in with no subscription surcharge, and systeme.io and Podia do not add a platform subscription fee (your payment processor's own terms apply). Switch 'Payment type' to 'Recurring membership' to include those surcharges."}},{"@type":"Question","name":"How does Skool's pricing work - Hobby vs Pro?","acceptedAnswer":{"@type":"Answer","text":"Hobby costs $9/mo ($7.50/mo billed yearly) with a 10% + $0.30 transaction fee on every charge. Pro costs $99/mo ($82/mo billed yearly) with 2.9% + $0.30 for charges up to $899 and 3.9% + $0.30 for charges above $900. Both fees include processing, and Skool is merchant of record, handling EU VAT. Growth Boost is on by default and takes a 30% commission only on customers Skool brings you (not modeled). On monthly billing, Pro starts beating Hobby at roughly $1,268/mo of collected sales ($90 plan gap divided by 7.1 percentage points); on yearly billing ($82 vs $7.50) at about $1,049/mo. If your price per charge is $900 or more, Pro's 3.9% rate raises the monthly-billing break-even to about $1,475/mo."}},{"@type":"Question","name":"How does Kajabi's pricing work in 2026?","acceptedAnswer":{"@type":"Answer","text":"Kajabi has three plans: Basic $179/mo ($143/mo billed yearly), Growth $249/mo ($199/mo) and Pro $499/mo ($399/mo), with a 14-day free trial and a 0% revenue share. Kajabi Payments card processing is 2.9% + $0.30 on Basic, 2.8% + $0.30 on Growth and 2.7% + $0.30 on Pro (international cards: 4.4%, 4.3% and 4.2% + $0.30). Subscriptions and payment plans add 0.7%. Kajabi Sales Tax is an optional add-on at $0.15 per transaction. Using an outside processor such as Stripe adds 2% (Basic), 1% (Growth) or 0.5% (Pro) on top of Stripe's own processing, which is not modeled here."}},{"@type":"Question","name":"What does Teachable charge?","acceptedAnswer":{"@type":"Answer","text":"Starter is $39/mo ($29/mo billed yearly) with a 7.5% transaction fee; Builder is $89/mo ($69/mo) and Growth is $189/mo ($139/mo), both with 0% transaction fees when you use Teachable Payments (a Custom plan is quote-based). Teachable Payments processing is 2.9% + $0.30 for US domestic cards and 4.4% + $0.30 for international cards, with a 7-day free trial and 30-day guarantee. On the default Standard bundle there is also a 0.5% tax handling fee where tax is assessed and a 0.7% fee on recurring transactions; the Go Global bundle adds 2.8% but waives those fees. Tax handling and Go Global are not modeled."}},{"@type":"Question","name":"What do Podia and Thinkific charge in 2026?","acceptedAnswer":{"@type":"Answer","text":"Podia: Mover $49/mo ($42/mo billed yearly) with a 5% Podia transaction fee; Shaker $99/mo ($84/mo) and Earthquaker $179/mo ($150/mo) with no Podia transaction fee; Stripe or PayPal processing of 2.9% + $0.30 applies on every plan. Thinkific: Start $109/mo ($82/mo billed yearly), Grow $219/mo ($164/mo) and Expand $499/mo ($374/mo); there is no platform transaction fee with Thinkific Payments at 2.9% + $0.30 (international cards +1.5%, subscriptions +0.7%, and a 0.5% sales tax fee where tax is assessed). Connecting your own Stripe instead adds a gateway fee of 2% (Start), 1% (Grow) or 0.5% (Expand), plus Stripe's processing, which is not modeled here."}},{"@type":"Question","name":"What are systeme.io's plan limits and prices?","acceptedAnswer":{"@type":"Answer","text":"Free ($0) includes 2,000 contacts, 3 sales funnels, 1 course (up to 500 students) and a $10,000 lifetime sales cap: an $8,000 warning is shown, and payment pages stop accepting new sales at $10,000 until you upgrade. Startup is $17/mo ($170/yr) with 5,000 contacts and 5 courses; Webinar is $47/mo ($470/yr) with 10,000 contacts, 20 courses and evergreen webinars; Unlimited is $97/mo ($970/yr) with unlimited contacts, courses and funnels. Every plan has a 0% transaction fee and unlimited email sends."}},{"@type":"Question","name":"How were these fees verified?","acceptedAnswer":{"@type":"Answer","text":"All prices and rates were checked in December 2026 against each provider's official pricing and fee documentation, linked in the sources below. They are USD list rates for a US-based creator paid by US domestic card unless noted, and exclude VAT or GST charged on fees, chargebacks, currency-conversion fees, optional add-ons and state sales-tax handling fees. Providers change pricing without notice, so confirm on the official page before you sign up."}}]}]}
+</script>
+<style>
+
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F3F4F6;
+  --track: #E9EBEF;
+  --text: #111214;
+  --quiet: #666B73;
+  --faint: #9AA0A8;
+  --bar: #868D96;
+  --key: #000000;
+  --on-key: #FFFFFF;
+  --good: #166534;
+  --good-bg: #E7F4EC;
+  --warn: #8A5A00;
+  --warn-bg: #FBF0D9;
+  --warn-bar: #D08A16;
+  --bad: #B42318;
+  --r: 20px;
+  --r-sm: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgb(255 255 255 / .07);
+    --track: rgb(255 255 255 / .14);
+    --text: #F4F5F7;
+    --quiet: #B6BAC4;
+    --faint: #7E8490;
+    --bar: #8F97A5;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --good: #7EE2A8;
+    --good-bg: rgb(60 200 120 / .16);
+    --warn: #F2C368;
+    --warn-bg: rgb(240 180 60 / .16);
+    --warn-bar: #E0A93F;
+    --bad: #FF8A7A;
+  }
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { text-wrap: balance; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px calc(56px + env(safe-area-inset-bottom)); }
+.top { padding: 8px 4px 20px; }
+h1 { font-size: clamp(24px, 4.6vw, 34px); line-height: 1.14; letter-spacing: -0.02em; margin: 0 0 10px; }
+.lede { margin: 0; max-width: 64ch; color: var(--quiet); font-size: 15px; line-height: 1.55; }
+.quiet { color: var(--quiet); }
+.small { font-size: 12.5px; }
+.hint { margin: 12px 0 0; font-size: 12.5px; color: var(--quiet); line-height: 1.5; }
+
+.layout { display: grid; gap: 16px; }
+.results { display: grid; gap: 16px; min-width: 0; }
+@media (min-width: 1020px) {
+  .layout { grid-template-columns: 340px minmax(0, 1fr); align-items: start; gap: 20px; }
+  .inputs { position: sticky; top: 20px; }
+}
+.card { background: var(--card); border-radius: var(--r); padding: 16px; min-width: 0; }
+@media (min-width: 640px) { .card { padding: 20px; } }
+.card-title { font-size: 15px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.card-head .card-title { flex: 1 1 auto; }
+
+/* inputs */
+.inputs .card-title { margin-bottom: 2px; }
+.field { padding: 10px 0 2px; }
+.field-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 0; }
+.field-head label, .field-head .label { font-size: 14px; font-weight: 600; }
+.num-wrap {
+  display: inline-flex; align-items: center; gap: 2px;
+  background: var(--fill); border-radius: var(--r-sm); padding: 0 10px; height: 44px; flex: 0 0 auto;
+}
+.num-wrap:focus-within { box-shadow: inset 0 0 0 2px var(--key); }
+.num-wrap .aff, .num-wrap .suffix { color: var(--quiet); font-size: 13.5px; }
+.num-wrap input {
+  width: 74px; border: 0; background: transparent; color: var(--text);
+  font: inherit; font-size: 16px; font-weight: 600; text-align: right; height: 42px; padding: 0; outline: none;
+  -moz-appearance: textfield; appearance: textfield;
+}
+.num-wrap input::-webkit-outer-spin-button,
+.num-wrap input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=range] {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0;
+  background: transparent; cursor: pointer; touch-action: pan-y;
+}
+input[type=range]:focus { outline: none; }
+input[type=range]::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--key) 0%, var(--key) var(--p, 0%), var(--track) var(--p, 0%), var(--track) 100%);
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin-top: -9px;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--key);
+  box-shadow: 0 1px 4px rgb(0 0 0 / .18);
+}
+input[type=range]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--key); }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 999px; background: var(--track); }
+input[type=range]::-moz-range-progress { height: 6px; border-radius: 999px; background: var(--key); }
+input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--card); border: 2px solid var(--key); }
+.seg { display: flex; gap: 4px; background: var(--fill); border-radius: 999px; padding: 4px; margin-top: 6px; }
+.seg-btn {
+  flex: 1 1 0; min-height: 44px; border: 0; border-radius: 999px; background: transparent;
+  color: var(--quiet); font-size: 13px; font-weight: 600; line-height: 1.2; padding: 4px 8px; cursor: pointer;
+  transition: transform 120ms ease-out, background-color 160ms ease-out, color 160ms ease-out;
+}
+.seg-btn:active { transform: scale(.97); }
+.seg-btn.is-on { background: var(--key); color: var(--on-key); }
+
+/* summary cards */
+.summaries { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 560px) { .summaries { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.summary .cap { font-size: 13px; color: var(--quiet); line-height: 1.35; }
+@media (min-width: 560px) { .summary .cap { min-height: 2.7em; } }
+.summary .big {
+  margin-top: 4px; font-size: clamp(26px, 3.4vw, 31px); font-weight: 700; line-height: 1.1;
+  letter-spacing: -0.02em; white-space: nowrap;
+}
+.summary .unit { font-size: 14px; font-weight: 500; color: var(--quiet); margin-left: 4px; letter-spacing: 0; }
+.summary .sub { margin-top: 6px; font-size: 13px; color: var(--quiet); line-height: 1.4; }
+.summary-main { background: var(--key); color: var(--on-key); }
+.summary-main .cap, .summary-main .unit, .summary-main .sub { color: inherit; opacity: .72; }
+.summary .big.good { color: var(--good); }
+.summary .tag { margin-top: 8px; }
+.summary-main .unit { opacity: .72; }
+
+/* tags */
+.tag {
+  display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+  white-space: nowrap; line-height: 1.35; vertical-align: 1px;
+}
+.tag-best { background: var(--good-bg); color: var(--good); }
+.tag-warn { background: var(--warn-bg); color: var(--warn); }
+.tag-quiet { background: var(--fill); color: var(--quiet); }
+
+/* chart */
+.chart { display: grid; gap: 14px; }
+.bar-row { display: grid; gap: 6px; min-width: 0; }
+.bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.bar-name { font-size: 14px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-width: 0; }
+.bar-val { font-size: 14px; font-weight: 700; white-space: nowrap; }
+.bar-track { height: 12px; border-radius: 999px; background: var(--fill); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--bar); }
+.bar-row.is-best .bar-fill { background: var(--key); }
+.bar-row.is-best .bar-track { background: var(--track); }
+.bar-row.is-base .bar-fill { background: var(--warn-bar); }
+.bar-row.is-base .bar-val { color: var(--warn); }
+
+/* table */
+.cmp { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.cmp th {
+  text-align: right; font-weight: 500; color: var(--quiet); font-size: 12.5px;
+  padding: 0 10px 10px; line-height: 1.3; vertical-align: bottom;
+}
+.cmp th:first-child { text-align: left; padding-left: 0; }
+.cmp th:last-child { padding-right: 0; }
+.cmp td { padding: 13px 10px; text-align: right; vertical-align: top; }
+.cmp td:first-child { text-align: left; padding-left: 0; }
+.cmp td:last-child { padding-right: 0; }
+.cmp tr.is-baseline td { background: var(--warn-bg); }
+.cmp tr.is-baseline td:first-child { border-radius: var(--r-sm) 0 0 var(--r-sm); padding-left: 12px; }
+.cmp tr.is-baseline td:last-child { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.pl-name { font-weight: 600; font-size: 14px; line-height: 1.35; }
+.cell-sub { font-size: 12px; color: var(--quiet); margin-top: 2px; line-height: 1.4; }
+.cell-val .strong { font-weight: 700; }
+.delta-pos { font-weight: 600; }
+.delta-neg { color: var(--quiet); }
+@media (max-width: 719px) {
+  .cmp thead { display: none; }
+  .cmp, .cmp tbody, .cmp tr, .cmp td { display: block; width: 100%; }
+  .cmp tr { background: var(--fill); border-radius: var(--r-sm); padding: 12px 14px 8px; margin-bottom: 10px; }
+  .cmp tr.is-baseline { background: var(--warn-bg); }
+  .cmp td { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 0; text-align: right; }
+  .cmp td::before { content: attr(data-label); font-size: 13px; color: var(--quiet); text-align: left; flex: 0 0 auto; }
+  .cmp td.cell-platform { display: block; text-align: left; padding: 0 0 6px; }
+  .cmp td.cell-platform::before { content: none; }
+  .cmp tr.is-baseline td { background: transparent; border-radius: 0; padding-left: 0; }
+  .cmp td:last-child { padding-right: 0; }
+  .cell-val { min-width: 0; text-align: right; }
+  .cmp td.cell-platform .cell-val { text-align: left; }
+}
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px;
+  border-radius: 999px; border: 0; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer;
+  transition: transform 120ms ease-out, opacity 120ms ease-out; white-space: nowrap;
+}
+.btn:active { transform: scale(.97); }
+.btn-key { background: var(--key); color: var(--on-key); }
+.btn-fill { background: var(--fill); color: var(--text); }
+
+/* alternatives */
+.cards-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 14px; }
+.alt { display: flex; flex-direction: column; gap: 8px; }
+.alt h3 { margin: 0; font-size: 17px; letter-spacing: -0.01em; }
+.alt-fee { margin: 0; font-size: 13px; font-weight: 600; line-height: 1.45; }
+.alt-desc { margin: 0; font-size: 14px; color: var(--quiet); line-height: 1.5; flex: 1 1 auto; }
+.alt .btn { align-self: flex-start; margin-top: 4px; }
+
+/* prose, faq, sources */
+.prose { margin-top: 36px; }
+.prose h2 { font-size: 21px; letter-spacing: -0.015em; margin: 34px 0 10px; line-height: 1.25; }
+.prose h2:first-child { margin-top: 0; }
+.prose p { margin: 0 0 12px; max-width: 74ch; line-height: 1.62; }
+.prose a { text-underline-offset: 2px; }
+.faq { display: grid; gap: 10px; margin-top: 14px; }
+.faq details { background: var(--card); border-radius: var(--r-sm); }
+.faq summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 44px; padding: 14px 16px; font-weight: 600; font-size: 15px; line-height: 1.4;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--quiet); line-height: 1; flex: 0 0 auto; }
+.faq details[open] summary::after { content: '–'; }
+.faq .faq-body { padding: 0 16px 16px; font-size: 14px; color: var(--quiet); line-height: 1.6; }
+.faq .faq-body p { margin: 0 0 8px; }
+.faq .faq-body p:last-child { margin-bottom: 0; }
+.sources { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--quiet); line-height: 1.7; }
+.sources a { color: var(--text); }
+footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 1.6; }
+footer p { margin: 0 0 8px; max-width: 80ch; }
+footer strong { color: var(--text); font-weight: 600; }
+
+/* cross-page nav */
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.nav a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--card); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none;
+  transition: transform 120ms ease-out, color 160ms ease-out;
+}
+.nav a:active { transform: scale(.97); }
+.nav a.is-current { background: var(--key); color: var(--on-key); }
+.nav a:not(.is-current):hover { color: var(--text); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <nav class="nav" aria-label="Calculators">
+      <a href="/">Digital product fees</a>
+      <a class="is-current" href="/course-calculator" aria-current="page">Course &amp; membership fees</a>
+    </nav>
+    <h1>Course &amp; Membership Platform Fee &amp; Net Payout Calculator</h1>
+    <p class="lede">Selling courses or a membership? Enter your price and monthly charges to see what you'd actually keep on systeme.io, Teachable, Kajabi, Podia, Thinkific and Skool — after plan fees, platform transaction fees and card processing. <span class="quiet">Fees verified December 2026.</span></p>
+  </header>
+
+  <div class="layout">
+    <section class="card inputs" aria-labelledby="inputsTitle">
+      <h2 class="card-title" id="inputsTitle">Your numbers</h2>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="priceNum">Price per charge</label>
+          <div class="num-wrap"><span class="aff">$</span><input id="priceNum" type="number" inputmode="decimal" min="1" max="100000" step="any" value="49" aria-label="Course price or monthly membership price in US dollars"></div>
+        </div>
+        <input id="priceRange" type="range" min="1" max="500" step="1" value="49" aria-label="Price per charge slider">
+      </div>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="unitsNum">Sales / monthly charges</label>
+          <div class="num-wrap"><input id="unitsNum" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="40" aria-label="Sales or monthly membership charges per month"><span class="suffix">/mo</span></div>
+        </div>
+        <input id="unitsRange" type="range" min="0" max="500" step="1" value="40" aria-label="Sales or monthly charges slider">
+      </div>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="intlNum">International card share</label>
+          <div class="num-wrap"><input id="intlNum" type="number" inputmode="numeric" min="0" max="100" step="1" value="35" aria-label="International card share in percent"><span class="suffix">%</span></div>
+        </div>
+        <input id="intlRange" type="range" min="0" max="100" step="1" value="35" aria-label="International card share slider">
+      </div>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="refundNum">Refund rate</label>
+          <div class="num-wrap"><input id="refundNum" type="number" inputmode="decimal" min="0" max="100" step="any" value="2" aria-label="Refund rate in percent"><span class="suffix">%</span></div>
+        </div>
+        <input id="refundRange" type="range" min="0" max="30" step="0.5" value="2" aria-label="Refund rate slider">
+      </div>
+
+      <div class="field">
+        <div class="field-head"><span class="label" id="billingLabel">Platform plan billing</span></div>
+        <div class="seg" role="group" aria-labelledby="billingLabel">
+          <button type="button" class="seg-btn is-on" data-billing="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" class="seg-btn" data-billing="annual" aria-pressed="false">Annual · billed yearly</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="field-head"><span class="label" id="payLabel">Payment type</span></div>
+        <div class="seg" role="group" aria-labelledby="payLabel">
+          <button type="button" class="seg-btn is-on" data-payment="onetime" aria-pressed="true">One-time course</button>
+          <button type="button" class="seg-btn" data-payment="recurring" aria-pressed="false">Recurring membership</button>
+        </div>
+      </div>
+
+      <p class="hint">Modeled on a US-based creator, USD list rates. For a membership, count each monthly member payment as one sale. Annual billing uses each vendor's per-month price when billed yearly. Recurring membership adds the documented subscription surcharges (Kajabi, Teachable Standard and Thinkific: +0.7%). The international share adds the 1.5% card surcharge on platforms that charge one. Refunded sales are treated as not collected.</p>
+    </section>
+
+    <div class="results">
+
+      <section class="summaries" aria-label="Results summary">
+        <div class="card summary summary-main">
+          <div class="cap">Best net payout</div>
+          <div class="big"><span id="bestNet">$0</span><span class="unit">/mo</span></div>
+          <div class="sub"><span id="bestName">—</span> · <span id="bestEff">—</span> total fees</div>
+        </div>
+        <div class="card summary">
+          <div class="cap">Monthly savings vs Teachable Starter</div>
+          <div class="big" id="saveMoBig"><span id="saveMo">$0</span><span class="unit">/mo</span></div>
+          <div class="sub"><span id="saveYr">$0</span><span id="saveYrLabel"> more per year</span></div>
+        </div>
+        <div class="card summary">
+          <div class="cap">Skool Pro break-even vs Hobby</div>
+          <div class="big"><span id="beSales">$1,268</span><span class="unit">/mo sales</span></div>
+          <div class="sub" id="beSub">—</div>
+          <div><span class="tag tag-quiet" id="beTag">—</span></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="chartTitle">
+        <div class="card-head">
+          <h2 class="card-title" id="chartTitle">Monthly net payout</h2>
+          <span class="quiet small">sorted high to low</span>
+        </div>
+        <div id="chart" class="chart"></div>
+        <p class="hint">After platform transaction fees, card processing and plan fees. Teachable Starter is the amber bar used as the comparison baseline. All 18 plans are shown — systeme.io keeps the same 0% transaction fee on Free, Startup, Webinar and Unlimited.</p>
+      </section>
+
+      <section class="card" aria-labelledby="tableTitle">
+        <div class="card-head">
+          <h2 class="card-title" id="tableTitle">Detailed comparison</h2>
+          <a id="csvLink" class="btn btn-fill" download="course-platform-fee-comparison.csv" href="#">Export CSV</a>
+        </div>
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">Platform &amp; plan</th>
+              <th scope="col">Monthly fees</th>
+              <th scope="col">Effective fee</th>
+              <th scope="col">Net payout</th>
+              <th scope="col">vs Teachable Starter</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+        <p class="hint">Effective fee = total monthly fees ÷ collected sales after refunds. "vs Teachable Starter" shows how much more or less you keep each month compared with selling on Teachable's Starter plan at the same numbers.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <section class="prose" aria-labelledby="verdictTitle">
+    <h2 id="verdictTitle">What the numbers say for you</h2>
+    <p>At your numbers above ($<span id="vPrice">49</span> per charge, <span id="vUnits">40</span> charges a month, <span id="vIntl">35</span>% international cards, <span id="vRefund">2</span>% refunds; plan billing: <span id="vBilling">monthly</span>; payment type: <span id="vPayment">one-time</span>), the plan that leaves you the most is <strong id="vBestName">systeme.io Free</strong> at about <strong id="vBestNet">$0/mo</strong>. <span id="vBaseName">Teachable Starter</span> would leave you <strong id="vBaseNet">$0/mo</strong> — <strong id="vDiff">$0 less a month</strong>, or <strong id="vDiffYr">$0 a year</strong>.</p>
+    <p>Course platforms charge in two different ways. Some take a cut of every sale — Teachable Starter (7.5%), Podia Mover (5%) and Skool Hobby (10% + $0.30) — while others charge only a monthly plan plus card processing: systeme.io (all plans, including Free), Kajabi, Teachable Builder and Growth, Podia Shaker and Earthquaker, Thinkific and Skool Pro (whose 2.9% + $0.30 is an all-in fee that includes processing).</p>
+    <p>Percentage fees grow with your price and volume. On a $49 charge, Teachable Starter's 7.5% adds $3.68 to every sale on top of card processing and its $39/mo plan, while systeme.io's Free plan charges $0 a month and 0% of sales for up to 2,000 contacts, one course (500 students) and $10,000 in lifetime sales. High monthly plans such as Kajabi ($179–$499/mo) and Thinkific ($109–$499/mo) only pay off once your volume is large enough to make their lower card rates or included marketing tools worthwhile — the calculator shows the exact crossover for your numbers.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="altTitle">
+    <h2 id="altTitle">Course &amp; membership platforms at a glance</h2>
+    <p>Fee structures below are the same ones the calculator uses, checked in December 2026 against each provider's own pricing page. Monthly prices are shown first; annual billing usually saves two months or about 20–25%.</p>
+    <div class="cards-grid">
+      <article class="card alt">
+        <h3>systeme.io</h3>
+        <p class="alt-fee">0% transaction fee on every plan · Free $0 · Startup $17 · Webinar $47 · Unlimited $97 /mo · Stripe/PayPal 2.9% + $0.30</p>
+        <p class="alt-desc">Online courses, funnels, email marketing and a built-in affiliate program. The Free plan covers 2,000 contacts, 1 course and $10,000 in lifetime sales; paid plans keep the 0% transaction fee.</p>
+        <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
+      </article>
+      <article class="card alt">
+        <h3>Teachable</h3>
+        <p class="alt-fee">Starter $39/mo + 7.5% · Builder $89/mo + 0% · Growth $189/mo + 0% · Teachable Payments 2.9% + $0.30 · annual saves ~22%</p>
+        <p class="alt-desc">Course-first platform with built-in memberships, community, upsells and tax handling through Teachable Payments. The 0% transaction fee applies on Builder, Growth and Custom.</p>
+        <a class="btn btn-fill" href="https://www.teachable.com/pricing" target="_blank" rel="noopener">See Teachable pricing</a>
+      </article>
+      <article class="card alt">
+        <h3>Kajabi</h3>
+        <p class="alt-fee">0% revenue share · Basic $179 · Growth $249 · Pro $499 /mo · Kajabi Payments 2.9% / 2.8% / 2.7% + $0.30 · annual saves ~20%</p>
+        <p class="alt-desc">All-in-one courses, coaching, community and marketing with no revenue share. Card rates fall slightly on higher plans, and subscriptions add 0.7%.</p>
+        <a class="btn btn-fill" href="https://www.kajabi.com/pricing" target="_blank" rel="noopener">See Kajabi pricing</a>
+      </article>
+      <article class="card alt">
+        <h3>Podia</h3>
+        <p class="alt-fee">Mover $49/mo + 5% · Shaker $99/mo + 0% · Earthquaker $179/mo + 0% · Stripe/PayPal 2.9% + $0.30</p>
+        <p class="alt-desc">Courses, digital downloads, community and email in one place. The 5% Podia fee on Mover disappears on Shaker and Earthquaker.</p>
+        <a class="btn btn-fill" href="https://www.podia.com/pricing" target="_blank" rel="noopener">See Podia pricing</a>
+      </article>
+      <article class="card alt">
+        <h3>Thinkific</h3>
+        <p class="alt-fee">Start $109 · Grow $219 · Expand $499 /mo · 0% platform fee · Thinkific Payments 2.9% + $0.30</p>
+        <p class="alt-desc">Course builder with unlimited courses on every plan. There is no free plan for new accounts — Start is the entry plan — and annual billing saves about 25%.</p>
+        <a class="btn btn-fill" href="https://www.thinkific.com/pricing/" target="_blank" rel="noopener">See Thinkific pricing</a>
+      </article>
+      <article class="card alt">
+        <h3>Skool</h3>
+        <p class="alt-fee">Hobby $9/mo + 10% + $0.30 · Pro $99/mo + 2.9% + $0.30 (3.9% above $900) · processing included</p>
+        <p class="alt-desc">Community-first platform with courses, live calls and a member affiliate program on Pro. Skool is merchant of record and handles EU VAT.</p>
+        <a class="btn btn-fill" href="https://www.skool.com/pricing" target="_blank" rel="noopener">See Skool pricing</a>
+      </article>
+    </div>
+    <p>Also selling digital downloads, templates or ebooks? Compare Gumroad, Payhip, Kit, Stripe Managed Payments and systeme.io on the <a href="/">Digital Product Platform Fee Calculator</a>.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Which course platform keeps the most of my sales?</summary>
+        <div class="faq-body"><p>It depends on your price, volume and plan. systeme.io charges a 0% platform transaction fee on every plan, including the Free plan, so you only pay Stripe or PayPal processing (2.9% + $0.30 for US domestic cards). Kajabi also takes 0% revenue share, but its plans start at $179/mo. Teachable's Starter plan ($39/mo) charges 7.5% on every sale, while its Builder and Growth plans ($89 and $189/mo) charge 0%. Podia's Mover plan ($49/mo) charges 5%, while Shaker and Earthquaker charge 0%. Skool's Hobby plan ($9/mo) charges 10% + $0.30 per transaction and Pro ($99/mo) charges 2.9% + $0.30 (3.9% above $900). Thinkific charges no platform fee, but its plans start at $109/mo. Enter your numbers in the calculator above to see the ranking for your price and volume.</p></div>
+      </details>
+      <details>
+        <summary>Do these fees include card processing?</summary>
+        <div class="faq-body"><p>For Skool, yes: its 10% + $0.30 (Hobby) and 2.9% + $0.30 (Pro) transaction fees already include payment processing. For the other platforms the calculator adds card processing on top. systeme.io passes through your own Stripe or PayPal rate, modeled at Stripe's standard US rate of 2.9% + $0.30 per domestic card plus 1.5% for international cards. Teachable Payments charges 2.9% + $0.30 for US domestic cards and 4.4% + $0.30 for international cards. Kajabi Payments charges 2.9% + $0.30 on Basic, 2.8% + $0.30 on Growth and 2.7% + $0.30 on Pro (4.4%, 4.3% and 4.2% + $0.30 for international cards). Podia uses Stripe or PayPal at 2.9% + $0.30. Thinkific Payments charges 2.9% + $0.30, with 1.5% extra for international cards.</p></div>
+      </details>
+      <details>
+        <summary>How does annual billing change the comparison?</summary>
+        <div class="faq-body"><p>The "Annual · billed yearly" toggle uses each vendor's per-month price when you pay for a full year up front: systeme.io Startup $170/yr ($14.17/mo) instead of $17, Teachable Starter $29/mo ($348/yr) instead of $39, Kajabi Basic $143/mo ($1,716/yr) instead of $179, Podia Mover $42/mo ($504/yr) instead of $49, Thinkific Start $82/mo ($978/yr) instead of $109, and Skool Hobby $7.50/mo ($90/yr) instead of $9. Annual plans are billed for the whole year at once. Transaction and processing fees do not change.</p></div>
+      </details>
+      <details>
+        <summary>What changes for a recurring membership?</summary>
+        <div class="faq-body"><p>Three platforms charge a documented subscription surcharge on recurring payments: Kajabi and Teachable's Standard bundle add 0.7% per recurring transaction, and Thinkific Payments adds 0.7% for subscriptions and payment plans. Skool's fee is all-in with no subscription surcharge, and systeme.io and Podia do not add a platform subscription fee (your payment processor's own terms apply). Switch "Payment type" to "Recurring membership" to include those surcharges.</p></div>
+      </details>
+      <details>
+        <summary>How does Skool's pricing work — Hobby vs Pro?</summary>
+        <div class="faq-body"><p>Hobby costs $9/mo ($7.50/mo billed yearly) with a 10% + $0.30 transaction fee on every charge. Pro costs $99/mo ($82/mo billed yearly) with 2.9% + $0.30 for charges up to $899 and 3.9% + $0.30 for charges above $900. Both fees include processing, and Skool is merchant of record, handling EU VAT. Growth Boost is on by default and takes a 30% commission only on customers Skool brings you (not modeled). On monthly billing, Pro starts beating Hobby at roughly $1,268/mo of collected sales ($90 plan gap ÷ 7.1 percentage points); on yearly billing ($82 vs $7.50) at about $1,049/mo. If your price per charge is $900 or more, Pro's 3.9% rate raises the monthly-billing break-even to about $1,475/mo.</p></div>
+      </details>
+      <details>
+        <summary>How does Kajabi's pricing work in 2026?</summary>
+        <div class="faq-body"><p>Kajabi has three plans: Basic $179/mo ($143/mo billed yearly), Growth $249/mo ($199/mo) and Pro $499/mo ($399/mo), with a 14-day free trial and a 0% revenue share. Kajabi Payments card processing is 2.9% + $0.30 on Basic, 2.8% + $0.30 on Growth and 2.7% + $0.30 on Pro (international cards: 4.4%, 4.3% and 4.2% + $0.30). Subscriptions and payment plans add 0.7%. Kajabi Sales Tax is an optional add-on at $0.15 per transaction. Using an outside processor such as Stripe adds 2% (Basic), 1% (Growth) or 0.5% (Pro) on top of Stripe's own processing, which is not modeled here.</p></div>
+      </details>
+      <details>
+        <summary>What does Teachable charge?</summary>
+        <div class="faq-body"><p>Starter is $39/mo ($29/mo billed yearly) with a 7.5% transaction fee; Builder is $89/mo ($69/mo) and Growth is $189/mo ($139/mo), both with 0% transaction fees when you use Teachable Payments (a Custom plan is quote-based). Teachable Payments processing is 2.9% + $0.30 for US domestic cards and 4.4% + $0.30 for international cards, with a 7-day free trial and 30-day guarantee. On the default Standard bundle there is also a 0.5% tax handling fee where tax is assessed and a 0.7% fee on recurring transactions; the Go Global bundle adds 2.8% but waives those fees. Tax handling and Go Global are not modeled.</p></div>
+      </details>
+      <details>
+        <summary>What do Podia and Thinkific charge in 2026?</summary>
+        <div class="faq-body"><p>Podia: Mover $49/mo ($42/mo billed yearly) with a 5% Podia transaction fee; Shaker $99/mo ($84/mo) and Earthquaker $179/mo ($150/mo) with no Podia transaction fee; Stripe or PayPal processing of 2.9% + $0.30 applies on every plan. Thinkific: Start $109/mo ($82/mo billed yearly), Grow $219/mo ($164/mo) and Expand $499/mo ($374/mo); there is no platform transaction fee with Thinkific Payments at 2.9% + $0.30 (international cards +1.5%, subscriptions +0.7%, and a 0.5% sales tax fee where tax is assessed). Connecting your own Stripe instead adds a gateway fee of 2% (Start), 1% (Grow) or 0.5% (Expand), plus Stripe's processing, which is not modeled here.</p></div>
+      </details>
+      <details>
+        <summary>What are systeme.io's plan limits and prices?</summary>
+        <div class="faq-body"><p>Free ($0) includes 2,000 contacts, 3 sales funnels, 1 course (up to 500 students) and a $10,000 lifetime sales cap: an $8,000 warning is shown, and payment pages stop accepting new sales at $10,000 until you upgrade. Startup is $17/mo ($170/yr) with 5,000 contacts and 5 courses; Webinar is $47/mo ($470/yr) with 10,000 contacts, 20 courses and evergreen webinars; Unlimited is $97/mo ($970/yr) with unlimited contacts, courses and funnels. Every plan has a 0% transaction fee and unlimited email sends.</p></div>
+      </details>
+      <details>
+        <summary>How were these fees verified?</summary>
+        <div class="faq-body"><p>All prices and rates were checked in December 2026 against each provider's official pricing and fee documentation, linked in the sources below. They are USD list rates for a US-based creator paid by US domestic card unless noted, and exclude VAT or GST charged on fees, chargebacks, currency-conversion fees, optional add-ons and state sales-tax handling fees. Providers change pricing without notice, so confirm on the official page before you sign up.</p></div>
+      </details>
+    </div>
+
+    <h2>Sources (checked December 2026)</h2>
+    <ul class="sources">
+      <li>systeme.io — <a href="https://systeme.io/pricing" target="_blank" rel="noopener">Pricing (0% transaction fees on all plans)</a></li>
+      <li>Teachable — <a href="https://www.teachable.com/pricing" target="_blank" rel="noopener">Pricing</a> and <a href="https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles" target="_blank" rel="noopener">Transaction fees and bundles</a></li>
+      <li>Kajabi — <a href="https://www.kajabi.com/pricing" target="_blank" rel="noopener">Pricing</a>, <a href="https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing" target="_blank" rel="noopener">Plans and pricing</a> and <a href="https://help.kajabi.com/en/articles/17174624-kajabi-payments-fees-united-states" target="_blank" rel="noopener">Kajabi Payments fees: United States</a></li>
+      <li>Podia — <a href="https://www.podia.com/pricing" target="_blank" rel="noopener">Pricing</a> and <a href="https://help.podia.com/en/articles/11371138-understanding-podia-transaction-fees" target="_blank" rel="noopener">Understanding Podia transaction fees</a></li>
+      <li>Thinkific — <a href="https://www.thinkific.com/pricing/" target="_blank" rel="noopener">Pricing</a>, <a href="https://support.thinkific.com/hc/en-us/articles/1500012376321-Thinkific-Payments-Supported-Countries-and-Transaction-Fees" target="_blank" rel="noopener">Thinkific Payments fees</a> and <a href="https://support.thinkific.com/hc/en-us/articles/41582716364567-Thinkific-s-2026-Plan-Pricing-Update-What-It-Means-for-You" target="_blank" rel="noopener">2026 plan pricing update</a></li>
+      <li>Skool — <a href="https://www.skool.com/pricing" target="_blank" rel="noopener">Pricing</a> and <a href="https://help.skool.com/article/86-subscriptions-faq" target="_blank" rel="noopener">Skool Payments FAQs</a></li>
+      <li>Stripe — <a href="https://stripe.com/pricing" target="_blank" rel="noopener">Pricing (card processing and international card fees, used for systeme.io and Podia)</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links, including the systeme.io link. If you sign up through them, we may earn a commission at no extra cost to you. The comparison is calculated from the published fee data shown and is not influenced by commissions.</p>
+    <p><strong>Fees verified December 2026.</strong> Rates are USD list prices for a US-based creator on domestic cards unless noted, based on each provider's official pricing pages and documentation. They exclude VAT or GST charged on fees, chargebacks, currency-conversion fees, optional add-ons (such as Kajabi Sales Tax) and state sales-tax handling fees. Providers can change pricing at any time — confirm on the official page before signing up. This calculator is for information only and is not financial, tax or legal advice. Independent tool; not endorsed by any provider listed.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var SKOOL_HI_FROM = 900;
+
+  var DEFAULTS = { price: 49, units: 40, intl: 35, refund: 2, billing: 'monthly', payment: 'onetime' };
+  var STORE = { price: 'ccc_price', units: 'ccc_units', intl: 'ccc_intl', refund: 'ccc_refund', billing: 'ccc_billing', payment: 'ccc_payment' };
+  var LIMITS = { price: [1, 100000], units: [0, 1000000], intl: [0, 100], refund: [0, 100] };
+
+  var PLANS = [
+    { id: 'systemeFree', name: 'systeme.io Free', platform: 'systeme.io', plan: 'Free', monthly: 0, annualTotal: 0,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: 'You file sales tax', limits: '2,000 contacts · 1 course · $10k lifetime cap' },
+    { id: 'systemeStartup', name: 'systeme.io Startup', platform: 'systeme.io', plan: 'Startup', monthly: 17, annualTotal: 170,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: 'You file sales tax', limits: '5,000 contacts · 5 courses' },
+    { id: 'systemeWebinar', name: 'systeme.io Webinar', platform: 'systeme.io', plan: 'Webinar', monthly: 47, annualTotal: 470,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: 'You file sales tax', limits: '10,000 contacts · 20 courses' },
+    { id: 'systemeUnlimited', name: 'systeme.io Unlimited', platform: 'systeme.io', plan: 'Unlimited', monthly: 97, annualTotal: 970,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: 'You file sales tax', limits: 'Unlimited contacts & courses' },
+    { id: 'teachableStarter', name: 'Teachable Starter', platform: 'Teachable', plan: 'Starter', monthly: 39, annualTotal: 348,
+      platformPct: 0.075, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '7.5% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax & VAT handled', limits: '5 products' },
+    { id: 'teachableBuilder', name: 'Teachable Builder', platform: 'Teachable', plan: 'Builder', monthly: 89, annualTotal: 828,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax & VAT handled', limits: '10 products' },
+    { id: 'teachableGrowth', name: 'Teachable Growth', platform: 'Teachable', plan: 'Growth', monthly: 189, annualTotal: 1668,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax & VAT handled', limits: '50 products' },
+    { id: 'kajabiBasic', name: 'Kajabi Basic', platform: 'Kajabi', plan: 'Basic', monthly: 179, annualTotal: 1716,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% revenue share + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax add-on $0.15/txn', limits: '2,500 contacts' },
+    { id: 'kajabiGrowth', name: 'Kajabi Growth', platform: 'Kajabi', plan: 'Growth', monthly: 249, annualTotal: 2388,
+      platformPct: 0, cardPct: 0.028, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% revenue share + 2.8% + $0.30 + 1.5% intl', taxShort: 'Sales tax add-on $0.15/txn', limits: '25,000 contacts' },
+    { id: 'kajabiPro', name: 'Kajabi Pro', platform: 'Kajabi', plan: 'Pro', monthly: 499, annualTotal: 4788,
+      platformPct: 0, cardPct: 0.027, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% revenue share + 2.7% + $0.30 + 1.5% intl', taxShort: 'Sales tax add-on $0.15/txn', limits: '100,000 contacts' },
+    { id: 'podiaMover', name: 'Podia Mover', platform: 'Podia', plan: 'Mover', monthly: 49, annualTotal: 504,
+      platformPct: 0.05, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '5% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax in 230 countries', limits: '100 subscribers · 50 products' },
+    { id: 'podiaShaker', name: 'Podia Shaker', platform: 'Podia', plan: 'Shaker', monthly: 99, annualTotal: 1008,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax in 230 countries', limits: '500 subscribers · 150 products' },
+    { id: 'podiaEarthquaker', name: 'Podia Earthquaker', platform: 'Podia', plan: 'Earthquaker', monthly: 179, annualTotal: 1800,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0,
+      feeBase: '0% + 2.9% + $0.30 + 1.5% intl', taxShort: 'Sales tax in 230 countries', limits: '1,000 subscribers · unlimited products' },
+    { id: 'thinkificStart', name: 'Thinkific Start', platform: 'Thinkific', plan: 'Start', monthly: 109, annualTotal: 978,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: '0.5% tax fee where assessed', limits: '1 community · 200 GB video/mo' },
+    { id: 'thinkificGrow', name: 'Thinkific Grow', platform: 'Thinkific', plan: 'Grow', monthly: 219, annualTotal: 1968,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: '0.5% tax fee where assessed', limits: '3 communities · 400 GB video/mo' },
+    { id: 'thinkificExpand', name: 'Thinkific Expand', platform: 'Thinkific', plan: 'Expand', monthly: 499, annualTotal: 4488,
+      platformPct: 0, cardPct: 0.029, fixed: 0.30, intlPct: 0.015, subPct: 0.007,
+      feeBase: '0% platform fee + 2.9% + $0.30 + 1.5% intl', taxShort: '0.5% tax fee where assessed', limits: '10 communities · 1,000 GB video/mo' },
+    { id: 'skoolHobby', name: 'Skool Hobby', platform: 'Skool', plan: 'Hobby', monthly: 9, annualTotal: 90,
+      platformPct: 0.10, cardPct: 0, fixed: 0.30, intlPct: 0, subPct: 0,
+      feeBase: '10% + $0.30 all-in (processing included)', taxShort: 'Merchant of record · tax handled', limits: 'No custom URL · no member affiliates' },
+    { id: 'skoolPro', name: 'Skool Pro', platform: 'Skool', plan: 'Pro', monthly: 99, annualTotal: 984,
+      platformPct: 0.029, hiFrom: SKOOL_HI_FROM, hiPlatformPct: 0.039, cardPct: 0, fixed: 0.30, intlPct: 0, subPct: 0,
+      feeBase: '2.9% + $0.30 all-in · 3.9% above $900', taxShort: 'Merchant of record · tax handled', limits: 'Custom URL · member affiliates' }
+  ];
+
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmtNum(v) { return String(Math.round(v * 100) / 100); }
+
+  var fmt0 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  var fmt2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function fmtPct(x) { return (x * 100).toFixed(1) + '%'; }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+
+  function feeTextFor(d, recurring) {
+    var s = d.feeBase;
+    if (recurring && d.subPct > 0) s += ' + 0.7% recurring';
+    return s;
+  }
+
+  function planMonthlyCost(d, annual) {
+    return annual ? d.annualTotal / 12 : d.monthly;
+  }
+
+  function computeRows(inp) {
+    var price = inp.price;
+    var units = inp.units;
+    var intlShare = inp.intl / 100;
+    var refundShare = inp.refund / 100;
+    var annual = inp.billing === 'annual';
+    var recurring = inp.payment === 'recurring';
+
+    var charged = units * (1 - refundShare);
+    var gross = price * units;
+    var collected = price * charged;
+
+    var rows = PLANS.map(function (d) {
+      var hi = !!(d.hiFrom && price >= d.hiFrom);
+      var platformPct = hi ? d.hiPlatformPct : d.platformPct;
+      var pct = platformPct + d.cardPct + d.intlPct * intlShare + (recurring ? d.subPct : 0);
+      var feePerSale = Math.min(price * pct + d.fixed, price);
+      var txFees = feePerSale * charged;
+      var planFee = planMonthlyCost(d, annual);
+      var totalFees = txFees + planFee;
+      var net = collected - totalFees;
+      var eff = collected > 0 ? totalFees / collected : null;
+      return {
+        id: d.id, name: d.name, platform: d.platform, plan: d.plan,
+        feeText: feeTextFor(d, recurring), taxShort: d.taxShort, limits: d.limits,
+        monthly: planFee, annual: annual, annualTotal: d.annualTotal,
+        platformPct: platformPct, pct: pct, feePerSale: feePerSale,
+        txFees: txFees, planFee: planFee, totalFees: totalFees, net: net, eff: eff,
+        isBaseline: d.id === 'teachableStarter'
+      };
+    });
+
+    var sorted = rows.slice().sort(function (a, b) { return b.net - a.net; });
+    var base = null, best = null, hobby = null, pro = null;
+    rows.forEach(function (r) {
+      if (r.id === 'teachableStarter') base = r;
+      if (r.id === 'skoolHobby') hobby = r;
+      if (r.id === 'skoolPro') pro = r;
+      if (best === null || r.net > best.net) best = r;
+    });
+
+    // Skool Pro vs Hobby: plan gap / platform-rate gap = collected monthly sales at break-even
+    var rateGap = hobby.platformPct - pro.platformPct;
+    var planGap = pro.monthly - hobby.monthly;
+    var skoolBreakeven = rateGap > 0 ? planGap / rateGap : null;
+    var skoolBreakevenUnits = (skoolBreakeven === null || refundShare >= 1) ? null : skoolBreakeven / ((1 - refundShare) * price);
+    var proVsHobby = pro.net - hobby.net;
+
+    return {
+      rows: rows, sorted: sorted, best: best, base: base, hobby: hobby, pro: pro,
+      gross: gross, charged: charged, collected: collected,
+      savings: best.net - base.net,
+      skoolBreakeven: skoolBreakeven,
+      skoolBreakevenUnits: skoolBreakevenUnits,
+      proVsHobby: proVsHobby
+    };
+  }
+
+  function csvCell(v) {
+    v = String(v);
+    return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+
+  function buildCsv(r, inp) {
+    var lines = [];
+    lines.push(['Platform', 'Plan', 'Fee structure', 'Plan limits', 'Sales tax handling', 'Monthly plan fee (USD)', 'Total monthly fees (USD)', 'Effective fee (%)', 'Net payout (USD)', 'vs Teachable Starter (USD)'].map(csvCell).join(','));
+    r.sorted.forEach(function (x) {
+      var d = x.net - r.base.net;
+      if (Math.abs(d) < 0.005) d = 0;
+      var planName = x.plan + (x.id === r.best.id ? ' (Best)' : '') + (x.isBaseline ? ' (Baseline)' : '');
+      lines.push([
+        x.platform,
+        planName,
+        x.feeText,
+        x.limits,
+        x.taxShort,
+        x.planFee.toFixed(2),
+        x.totalFees.toFixed(2),
+        x.eff === null ? '' : (x.eff * 100).toFixed(2),
+        x.net.toFixed(2),
+        x.isBaseline ? '' : d.toFixed(2)
+      ].map(csvCell).join(','));
+    });
+    lines.push('');
+    lines.push('Assumptions');
+    lines.push(['Price per charge (USD)', inp.price.toFixed(2)].map(csvCell).join(','));
+    lines.push(['Sales / monthly charges', String(inp.units)].map(csvCell).join(','));
+    lines.push(['International card share (%)', String(inp.intl)].map(csvCell).join(','));
+    lines.push(['Refund rate (%)', String(inp.refund)].map(csvCell).join(','));
+    lines.push(['Platform plan billing', inp.billing === 'annual' ? 'Annual (billed yearly, per-month equivalent)' : 'Monthly'].map(csvCell).join(','));
+    lines.push(['Payment type', inp.payment === 'recurring' ? 'Recurring membership (+0.7% on Kajabi, Teachable, Thinkific)' : 'One-time course'].map(csvCell).join(','));
+    lines.push(['Monthly gross sales (USD)', r.gross.toFixed(2)].map(csvCell).join(','));
+    lines.push(['Collected sales after refunds (USD)', r.collected.toFixed(2)].map(csvCell).join(','));
+    lines.push(['Skool Pro vs Hobby break-even (collected monthly sales, USD)', r.skoolBreakeven === null ? '' : r.skoolBreakeven.toFixed(2)].map(csvCell).join(','));
+    lines.push(['Fees verified', 'December 2026'].map(csvCell).join(','));
+    lines.push(['Note', 'US creator, USD rates; international share assumes +1.5% where listed; excludes VAT/GST on fees, chargebacks, currency conversion, optional add-ons and state sales-tax handling fees.'].map(csvCell).join(','));
+    return '\uFEFF' + lines.join('\r\n') + '\r\n';
+  }
+
+  var state = { price: DEFAULTS.price, units: DEFAULTS.units, intl: DEFAULTS.intl, refund: DEFAULTS.refund, billing: DEFAULTS.billing, payment: DEFAULTS.payment };
+
+  function loadState() {
+    try {
+      ['price', 'units', 'intl', 'refund'].forEach(function (k) {
+        var raw = localStorage.getItem(STORE[k]);
+        if (raw === null || raw === '') return;
+        var v = parseFloat(raw);
+        if (Number.isFinite(v)) state[k] = clamp(v, LIMITS[k][0], LIMITS[k][1]);
+      });
+      var b = localStorage.getItem(STORE.billing);
+      if (b === 'monthly' || b === 'annual') state.billing = b;
+      var p = localStorage.getItem(STORE.payment);
+      if (p === 'onetime' || p === 'recurring') state.payment = p;
+    } catch (e) { /* storage unavailable: defaults stand */ }
+  }
+
+  function saveKey(k) {
+    try { localStorage.setItem(STORE[k], String(state[k])); } catch (e) { /* ignore */ }
+  }
+
+  function init() {
+    var ids = ['priceNum', 'priceRange', 'unitsNum', 'unitsRange', 'intlNum', 'intlRange', 'refundNum', 'refundRange',
+      'chart', 'tableBody', 'csvLink', 'bestNet', 'bestName', 'bestEff', 'saveMo', 'saveMoBig', 'saveYr', 'saveYrLabel',
+      'beSales', 'beSub', 'beTag', 'vPrice', 'vUnits', 'vIntl', 'vRefund', 'vBilling', 'vPayment',
+      'vBestName', 'vBestNet', 'vBaseName', 'vBaseNet', 'vDiff', 'vDiffYr'];
+    var el = {};
+    ids.forEach(function (id) { el[id] = document.getElementById(id); });
+    var segBtns = Array.prototype.slice.call(document.querySelectorAll('.seg-btn'));
+
+    var controls = [
+      { key: 'price', num: el.priceNum, range: el.priceRange },
+      { key: 'units', num: el.unitsNum, range: el.unitsRange },
+      { key: 'intl', num: el.intlNum, range: el.intlRange },
+      { key: 'refund', num: el.refundNum, range: el.refundRange }
+    ];
+
+    function paintRange(range) {
+      var min = parseFloat(range.min), max = parseFloat(range.max);
+      var v = clamp(parseFloat(range.value) || 0, min, max);
+      var pct = max > min ? ((v - min) / (max - min)) * 100 : 0;
+      range.style.setProperty('--p', pct.toFixed(1) + '%');
+    }
+
+    function syncRange(c) {
+      var min = parseFloat(c.range.min), max = parseFloat(c.range.max);
+      c.range.value = String(clamp(state[c.key], min, max));
+      paintRange(c.range);
+    }
+
+    function syncSegs() {
+      segBtns.forEach(function (b) {
+        var on;
+        if (b.hasAttribute('data-billing')) on = b.getAttribute('data-billing') === state.billing;
+        else if (b.hasAttribute('data-payment')) on = b.getAttribute('data-payment') === state.payment;
+        else on = false;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    function syncControls() {
+      controls.forEach(function (c) {
+        c.num.value = fmtNum(state[c.key]);
+        syncRange(c);
+      });
+      syncSegs();
+    }
+
+    controls.forEach(function (c) {
+      c.range.addEventListener('input', function () {
+        var v = parseFloat(c.range.value);
+        if (!Number.isFinite(v)) return;
+        state[c.key] = clamp(v, LIMITS[c.key][0], LIMITS[c.key][1]);
+        c.num.value = fmtNum(state[c.key]);
+        saveKey(c.key);
+        paintRange(c.range);
+        render();
+      });
+      c.num.addEventListener('input', function () {
+        var v = parseFloat(c.num.value);
+        if (!Number.isFinite(v)) return; // let the field be cleared while typing
+        state[c.key] = clamp(v, LIMITS[c.key][0], LIMITS[c.key][1]);
+        saveKey(c.key);
+        syncRange(c);
+        render();
+      });
+      c.num.addEventListener('blur', function () {
+        c.num.value = fmtNum(state[c.key]);
+        syncRange(c);
+      });
+      c.num.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') c.num.blur();
+      });
+    });
+
+    segBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (b.hasAttribute('data-billing')) {
+          var v = b.getAttribute('data-billing');
+          if (v !== 'monthly' && v !== 'annual') return;
+          state.billing = v;
+          saveKey('billing');
+        } else if (b.hasAttribute('data-payment')) {
+          var p = b.getAttribute('data-payment');
+          if (p !== 'onetime' && p !== 'recurring') return;
+          state.payment = p;
+          saveKey('payment');
+        } else {
+          return;
+        }
+        syncSegs();
+        render();
+      });
+    });
+
+    var csvUrl = null;
+
+    function render() {
+      var r = computeRows(state);
+      var best = r.best, base = r.base, sorted = r.sorted;
+
+      // summary: best
+      el.bestNet.textContent = fmt0.format(best.net);
+      el.bestName.textContent = best.name;
+      el.bestEff.textContent = best.eff === null ? '—' : fmtPct(best.eff);
+
+      // summary: savings vs Teachable Starter
+      var s = r.savings;
+      var sRounded = Math.abs(s) < 0.005 ? 0 : s;
+      el.saveMo.textContent = (sRounded > 0 ? '+' : (sRounded < 0 ? '−' : '')) + fmt0.format(Math.abs(sRounded));
+      el.saveYr.textContent = (sRounded > 0 ? '+' : (sRounded < 0 ? '−' : '')) + fmt0.format(Math.abs(sRounded) * 12);
+      el.saveYrLabel.textContent = sRounded < 0 ? ' less per year' : ' more per year';
+      if (el.saveMoBig && el.saveMoBig.classList) el.saveMoBig.classList.toggle('good', sRounded > 0);
+
+      // summary: Skool Pro break-even vs Hobby
+      el.beSales.textContent = r.skoolBreakeven === null ? '—' : fmt0.format(r.skoolBreakeven);
+      if (r.skoolBreakevenUnits === null) {
+        el.beSub.textContent = 'No collected sales at a 100% refund rate.';
+      } else {
+        el.beSub.textContent = '≈ ' + Math.ceil(r.skoolBreakevenUnits) + ' charges/mo at ' + fmt0.format(state.price) + ' after ' + fmtNum(state.refund) + '% refunds';
+      }
+      var proBetter = r.proVsHobby > 0.005;
+      el.beTag.className = 'tag ' + (proBetter ? 'tag-best' : 'tag-quiet');
+      if (proBetter) {
+        el.beTag.textContent = 'At your volume, Pro beats Hobby by ' + fmt2.format(r.proVsHobby) + '/mo';
+      } else if (r.proVsHobby < -0.005) {
+        el.beTag.textContent = 'At your volume, Hobby beats Pro by ' + fmt2.format(-r.proVsHobby) + '/mo';
+      } else {
+        el.beTag.textContent = 'Break-even at your volume';
+      }
+
+      // chart
+      var maxNet = 0;
+      sorted.forEach(function (x) { if (x.net > maxNet) maxNet = x.net; });
+      var chartHtml = '';
+      sorted.forEach(function (x) {
+        var isBest = x.id === best.id;
+        var w = maxNet > 0 && x.net > 0 ? Math.max(2, (x.net / maxNet) * 100) : 0;
+        var tags = isBest ? ' <span class="tag tag-best">Best</span>' : '';
+        if (x.isBaseline) tags += ' <span class="tag tag-warn">Baseline</span>';
+        chartHtml += '<div class="bar-row' + (isBest ? ' is-best' : '') + (x.isBaseline ? ' is-base' : '') + '">'
+          + '<div class="bar-head"><span class="bar-name">' + esc(x.name) + tags + '</span>'
+          + '<span class="bar-val">' + fmt0.format(x.net) + '<span class="quiet small"> /mo</span></span></div>'
+          + '<div class="bar-track"><div class="bar-fill" style="width:' + w.toFixed(1) + '%"></div></div>'
+          + '</div>';
+      });
+      el.chart.innerHTML = chartHtml;
+
+      // table
+      var tableHtml = '';
+      sorted.forEach(function (x) {
+        var isBest = x.id === best.id;
+        var tags = isBest ? ' <span class="tag tag-best">Best</span>' : '';
+        if (x.isBaseline) tags += ' <span class="tag tag-warn">Baseline</span>';
+
+        var d = x.net - base.net;
+        if (Math.abs(d) < 0.005) d = 0;
+        var deltaText, deltaClass;
+        if (x.isBaseline) {
+          deltaText = '—'; deltaClass = 'quiet';
+        } else if (d > 0) {
+          deltaText = '+' + fmt2.format(d); deltaClass = 'delta-pos';
+        } else if (d < 0) {
+          deltaText = '−' + fmt2.format(-d); deltaClass = 'delta-neg';
+        } else {
+          deltaText = '$0.00'; deltaClass = 'delta-pos';
+        }
+
+        var planLine;
+        if (x.planFee <= 0) planLine = '<div class="cell-sub">no plan fee</div>';
+        else if (x.annual) planLine = '<div class="cell-sub">incl. ' + fmt2.format(x.planFee) + '/mo billed yearly (' + fmt0.format(x.annualTotal) + '/yr)</div>';
+        else planLine = '<div class="cell-sub">incl. $' + fmtNum(x.planFee) + '/mo plan</div>';
+
+        tableHtml += '<tr' + (x.isBaseline ? ' class="is-baseline"' : '') + '>'
+          + '<td class="cell-platform" data-label="Plan"><div class="cell-val">'
+          + '<div class="pl-name">' + esc(x.name) + tags + '</div>'
+          + '<div class="cell-sub">' + esc(x.limits) + '</div>'
+          + '<div class="cell-sub">' + esc(x.feeText) + '</div>'
+          + '<div class="cell-sub">' + esc(x.taxShort) + '</div>'
+          + '</div></td>'
+          + '<td data-label="Monthly fees"><div class="cell-val"><div>' + fmt2.format(x.totalFees) + '</div>' + planLine + '</div></td>'
+          + '<td data-label="Effective fee"><div class="cell-val"><div>' + (x.eff === null ? '—' : fmtPct(x.eff)) + '</div></div></td>'
+          + '<td data-label="Net payout"><div class="cell-val"><div class="strong">' + fmt2.format(x.net) + '</div></div></td>'
+          + '<td data-label="vs Teachable Starter"><div class="cell-val"><div class="' + deltaClass + '">' + deltaText + '</div></div></td>'
+          + '</tr>';
+      });
+      el.tableBody.innerHTML = tableHtml;
+
+      // dynamic verdict sentence
+      el.vPrice.textContent = fmtNum(state.price);
+      el.vUnits.textContent = fmtNum(state.units);
+      el.vIntl.textContent = fmtNum(state.intl);
+      el.vRefund.textContent = fmtNum(state.refund);
+      el.vBilling.textContent = state.billing === 'annual' ? 'annual (billed yearly)' : 'monthly';
+      el.vPayment.textContent = state.payment === 'recurring' ? 'recurring membership' : 'one-time';
+      el.vBestName.textContent = best.name;
+      el.vBestNet.textContent = fmt0.format(best.net) + '/mo';
+      el.vBaseName.textContent = base.name;
+      el.vBaseNet.textContent = fmt0.format(base.net) + '/mo';
+      var diff = base.net - best.net;
+      if (Math.abs(diff) < 0.005) {
+        el.vDiff.textContent = 'the same a month';
+        el.vDiffYr.textContent = '$0 a year';
+      } else if (diff > 0) {
+        el.vDiff.textContent = fmt0.format(diff) + ' more a month';
+        el.vDiffYr.textContent = fmt0.format(diff * 12) + ' a year';
+      } else {
+        el.vDiff.textContent = fmt0.format(-diff) + ' less a month';
+        el.vDiffYr.textContent = fmt0.format(-diff * 12) + ' a year';
+      }
+
+      // CSV download link
+      try {
+        if (csvUrl && typeof URL !== 'undefined' && URL.revokeObjectURL) URL.revokeObjectURL(csvUrl);
+        csvUrl = URL.createObjectURL(new Blob([buildCsv(r, state)], { type: 'text/csv;charset=utf-8' }));
+        el.csvLink.href = csvUrl;
+      } catch (e) { /* blob unavailable: link stays as-is */ }
+    }
+
+    loadState();
+    syncControls();
+    render();
+  }
+
+  window.__courseFeeCalc = { computeRows: computeRows, buildCsv: buildCsv, DEFAULTS: DEFAULTS, PLANS: PLANS, SKOOL_HI_FROM: SKOOL_HI_FROM };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>

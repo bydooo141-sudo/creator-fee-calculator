@@ -12,6 +12,7 @@
 <meta property="og:title" content="Digital Product Platform Fee &amp; Net Payout Calculator">
 <meta property="og:description" content="Compare monthly net payout on 8 digital product platforms and see your savings vs Lemon Squeezy (sunsetting March 31, 2027). Fees verified December 2026.">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://creator-fee-calculator.vercel.app/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Digital Product Fee Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Compare monthly net payout after platform fees, payment processing and plan fees across systeme.io, Kit, Payhip, Gumroad, Stripe Managed Payments and Lemon Squeezy."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When does Lemon Squeezy stop processing payments?","acceptedAnswer":{"@type":"Answer","text":"Lemon Squeezy closed new store sign-ups on November 16, 2026 and will stop processing payments on March 31, 2027. The deadline will not be extended, and Lemon Squeezy recommends finishing your migration by mid-January 2027. Existing stores can keep selling until the cutoff, and revenue from completed transactions is paid out as usual."}},{"@type":"Question","name":"What is the cheapest Lemon Squeezy alternative?","acceptedAnswer":{"@type":"Answer","text":"It depends on your price and volume. At typical digital-product prices ($20 to $100), systeme.io (0% platform fee + 2.9% + $0.30 processing) and Kit (3.5% + $0.30 all-in) usually leave you the most per sale. Payhip's paid plans only pay off against Payhip's own Free plan: Plus ($29/mo) beats Free above about $967 of collected monthly sales, and Pro ($99/mo) beats Plus above about $3,500."}},{"@type":"Question","name":"Is Stripe Managed Payments cheaper than Lemon Squeezy?","acceptedAnswer":{"@type":"Answer","text":"Standard Managed Payments pricing is 3.5% plus Stripe payment processing (2.9% + $0.30 for US domestic cards, plus 1.5% for international cards), about 6.9% + $0.30 — slightly more than Lemon Squeezy's 5% + $0.50 (+1.5% international) for products above about $12. Stores that migrate from Lemon Squeezy get a promotional 1.5% Managed Payments fee through December 1, 2027, which brings the total to about 4.9% + $0.30 and makes it cheaper than Lemon Squeezy. Managed Payments is not available in every country Lemon Squeezy supported and does not support PayPal."}},{"@type":"Question","name":"Which platforms handle sales tax and VAT for me?","acceptedAnswer":{"@type":"Answer","text":"Gumroad, Lemon Squeezy and Stripe Managed Payments act as merchant of record and calculate, collect and remit sales tax and VAT on your behalf. Kit collects VAT only, not US sales tax. On systeme.io and Payhip you are the seller of record, so tax registration and filing are your responsibility, and the fees here do not include the cost of tax software."}},{"@type":"Question","name":"Do these fees include card processing?","acceptedAnswer":{"@type":"Answer","text":"Kit's 3.5% + $0.30 includes card processing, Gumroad's 30% Discover fee includes processing, and Lemon Squeezy's 5% + $0.50 covers processing and tax handling. systeme.io, Payhip and Stripe Managed Payments charge their own fee on top of Stripe or PayPal processing (2.9% + $0.30 for US domestic cards)."}},{"@type":"Question","name":"How is the international card share applied?","acceptedAnswer":{"@type":"Answer","text":"A 1.5% surcharge is added on the share of sales you enter as international cards for the platforms that charge one: Stripe-based checkouts (systeme.io, Payhip and Stripe Managed Payments) and Lemon Squeezy (+1.5% for transactions outside the US). Kit and Gumroad do not list an international surcharge and include processing in their all-in fee."}},{"@type":"Question","name":"How does Gumroad's fee work — Direct vs Discover?","acceptedAnswer":{"@type":"Answer","text":"Sales through your own Gumroad profile or direct links cost 10% + $0.50 plus card processing (2.9% + $0.30). Sales that come from Gumroad's Discover marketplace pay a flat 30% that includes processing. Once paid Direct sales reach $20,000 in a calendar month, new Direct sales drop to 5% + $0.50 plus processing for the rest of that month — that discount is not modeled here."}},{"@type":"Question","name":"How is the Payhip Plus break-even point calculated?","acceptedAnswer":{"@type":"Answer","text":"Payhip Plus costs $29/mo more than Free and cuts Payhip's platform fee from 5% to 2% — a 3-point saving. $29 ÷ 3% = $966.67 of collected monthly sales (after refunds). Below that, Free is cheaper; above it, Plus keeps more. Payhip Pro ($99/mo, 0% platform fee) overtakes Plus at about $3,500 of collected monthly sales ($70 ÷ 2%)."}},{"@type":"Question","name":"How were these fees verified?","acceptedAnswer":{"@type":"Answer","text":"All rates were checked in December 2026 against each provider's official pricing page and fee documentation, linked in the sources below. They are USD list rates for a US-based merchant paid by domestic card unless noted, and exclude VAT or GST charged on fees, chargebacks, currency-conversion fees and optional add-ons. Providers change pricing without notice, so confirm on the official page before you sign up."}}]}]}
 </script>
@@ -73,6 +74,16 @@ a { color: inherit; }
 button { font: inherit; color: inherit; }
 h1, h2, h3 { text-wrap: balance; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px calc(56px + env(safe-area-inset-bottom)); }
+/* cross-page nav */
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.nav a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--card); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none;
+  transition: transform 120ms ease-out, color 160ms ease-out;
+}
+.nav a:active { transform: scale(.97); }
+.nav a.is-current { background: var(--key); color: var(--on-key); }
+.nav a:not(.is-current):hover { color: var(--text); }
 .top { padding: 8px 4px 20px; }
 h1 { font-size: clamp(24px, 4.6vw, 34px); line-height: 1.14; letter-spacing: -0.02em; margin: 0 0 10px; }
 .lede { margin: 0; max-width: 64ch; color: var(--quiet); font-size: 15px; line-height: 1.55; }
@@ -257,6 +268,10 @@ footer strong { color: var(--text); font-weight: 600; }
 <div class="wrap">
 
   <header class="top">
+    <nav class="nav" aria-label="Calculators">
+      <a class="is-current" href="/" aria-current="page">Digital product fees</a>
+      <a href="/course-calculator">Course &amp; membership fees</a>
+    </nav>
     <h1>Digital Product Platform Fee &amp; Net Payout Calculator</h1>
     <p class="lede">Leaving Lemon Squeezy? Enter your price and monthly sales to see what you'd actually keep on 8 digital-product platforms — after platform fees, card processing and monthly plans. <span class="quiet">Fees verified December 2026.</span></p>
   </header>
@@ -404,6 +419,7 @@ footer strong { color: var(--text); font-weight: 600; }
         <a class="btn btn-fill" href="https://stripe.com/managed-payments" target="_blank" rel="noopener">See Stripe Managed Payments</a>
       </article>
     </div>
+    <p>Also selling courses or memberships? Compare systeme.io, Teachable, Kajabi, Podia, Thinkific and Skool on the <a href="/course-calculator">Course &amp; Membership Platform Fee Calculator</a>.</p>
   </section>
 
   <section class="prose" aria-labelledby="faqTitle">
