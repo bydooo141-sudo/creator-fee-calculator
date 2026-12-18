@@ -254,16 +254,20 @@ footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 
 footer p { margin: 0 0 8px; max-width: 80ch; }
 footer strong { color: var(--text); font-weight: 600; }
 
-/* cross-page nav */
-.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
-.nav a {
-  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
-  background: var(--card); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none;
-  transition: transform 120ms ease-out, color 160ms ease-out;
+/* cross-page top nav */
+.topnav { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 18px; align-items: center; }
+.topnav a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 999px;
+  background: var(--card); color: var(--quiet); font-size: 13px; font-weight: 600; text-decoration: none;
+  white-space: nowrap; transition: transform 120ms ease-out, color 160ms ease-out;
 }
-.nav a:active { transform: scale(.97); }
-.nav a.is-current { background: var(--key); color: var(--on-key); }
-.nav a:not(.is-current):hover { color: var(--text); }
+.topnav a:active { transform: scale(.97); }
+.topnav a.is-current { background: var(--key); color: var(--on-key); }
+.topnav a:not(.is-current):hover { color: var(--text); }
+@media (max-width: 560px) {
+  .topnav { gap: 6px; }
+  .topnav a { min-height: 34px; padding: 0 10px; font-size: 12.5px; }
+}
 
 </style>
 </head>
@@ -271,12 +275,17 @@ footer strong { color: var(--text); font-weight: 600; }
 <div class="wrap">
 
   <header class="top">
-    <nav class="nav" aria-label="Calculators">
+    <nav class="topnav" aria-label="Calculators">
       <a href="/">Digital product fees</a>
       <a href="/course-calculator">Course &amp; membership fees</a>
       <a class="is-current" href="/patreon-vs-substack" aria-current="page">Patreon vs Substack</a>
       <a href="/etsy-vs-gumroad">Etsy vs Gumroad</a>
       <a href="/email-list-cost">Email list cost</a>
+      <a href="/stan-store-vs-beacons">Stan vs Beacons</a>
+      <a href="/shopify-vs-gumroad">Shopify vs Gumroad</a>
+      <a href="/newsletter-monetization">Newsletter monetization</a>
+      <a href="/coaching-platform-fees">Coaching platform fees</a>
+      <a href="/ebook-template-profit">Ebook &amp; template profit</a>
     </nav>
     <h1>Patreon vs Substack vs Membership Fee &amp; Net Payout Calculator</h1>
     <p class="lede">Selling paid memberships or a subscription newsletter? Enter your monthly price and paying members to see what you'd actually keep on Patreon, Substack, Memberful, Ghost(Pro) and systeme.io — after platform fees, card processing and monthly plans. <span class="quiet">Fees verified December 2026.</span></p>
@@ -424,7 +433,7 @@ footer strong { color: var(--text); font-weight: 600; }
         <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
       </article>
     </div>
-    <p>Also comparing other creator fees? See the <a href="/">Digital Product Platform Fee Calculator</a>, the <a href="/course-calculator">Course &amp; Membership Platform Fee Calculator</a>, the <a href="/etsy-vs-gumroad">Etsy vs Gumroad vs Payhip Calculator</a> and the <a href="/email-list-cost">Email List &amp; Newsletter Cost Calculator</a>.</p>
+    <p>Also comparing other creator fees? See the <a href="/">Digital Product Platform Fee Calculator</a>, the <a href="/course-calculator">Course &amp; Membership Platform Fee Calculator</a>, the <a href="/etsy-vs-gumroad">Etsy vs Gumroad vs Payhip Calculator</a>, the <a href="/email-list-cost">Email List &amp; Newsletter Cost Calculator</a>, the <a href="/stan-store-vs-beacons">Stan Store vs Beacons Link-in-Bio Store Calculator</a>, the <a href="/shopify-vs-gumroad">Shopify vs Gumroad Digital Products Calculator</a>, the <a href="/newsletter-monetization">Paid Newsletter Revenue Calculator</a>, the <a href="/coaching-platform-fees">1:1 Coaching Platform Fee Calculator</a> and the <a href="/ebook-template-profit">Ebook &amp; Template Profit Calculator</a>.</p>
   </section>
 
   <section class="prose" aria-labelledby="faqTitle">

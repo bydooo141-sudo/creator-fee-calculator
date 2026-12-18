@@ -9,9 +9,21 @@ A free, single-page web tool that compares what creators actually keep after pla
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The entire calculator — self-contained HTML, CSS and JavaScript |
+| `index.html` | Digital Product Platform Fee & Net Payout Calculator (`/`) |
+| `course-calculator.html` | Course & Membership Platform Fee Calculator (`/course-calculator`) |
+| `patreon-vs-substack.html` | Patreon vs Substack Membership Fee Calculator (`/patreon-vs-substack`) |
+| `etsy-vs-gumroad.html` | Etsy vs Gumroad vs Payhip vs systeme.io Digital Downloads Calculator (`/etsy-vs-gumroad`) |
+| `email-list-cost.html` | Creator Email List & Newsletter Cost Calculator (`/email-list-cost`) |
+| `stan-store-vs-beacons.html` | Stan Store vs Beacons vs Linktree vs systeme.io Link-in-Bio Store Fee Calculator (`/stan-store-vs-beacons`) |
+| `shopify-vs-gumroad.html` | Shopify vs Gumroad vs Payhip vs systeme.io Digital Products Calculator (`/shopify-vs-gumroad`) |
+| `newsletter-monetization.html` | Paid Newsletter Revenue & Fee Calculator (`/newsletter-monetization`) |
+| `coaching-platform-fees.html` | 1:1 Coaching & Consulting Fee Calculator (`/coaching-platform-fees`) |
+| `ebook-template-profit.html` | Ebook & Notion Template Profit Calculator (`/ebook-template-profit`) |
+| `sitemap.xml` | All 10 calculator URLs for search engines |
 | `vercel.json` | Clean URLs, security headers and cache headers for Vercel |
 | `robots.txt` | Allows all crawlers |
+
+Each page is self-contained (inline CSS and JavaScript, no external requests) and shares the `.topnav` pill navigation linking all 10 calculators.
 
 ## Deploy on Vercel
 
