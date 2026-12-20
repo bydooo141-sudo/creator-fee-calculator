@@ -151,9 +151,9 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 }
 .seg-btn:active { transform: scale(.97); }
 .seg-btn.is-on { background: var(--key); color: var(--on-key); }
-.seg-region { border-radius: 16px; }
-.seg-region .seg-btn { border-radius: 12px; padding: 6px 8px; }
-.seg-btn small { display: block; font-size: 11px; font-weight: 500; opacity: .72; margin-top: 2px; }
+.seg-region { display: grid; grid-template-columns: 1fr; gap: 4px; border-radius: 16px; }
+.seg-region .seg-btn { border-radius: 10px; padding: 7px 10px; text-align: left; }
+.seg-btn small { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 500; opacity: .72; }
 .region-notice { background: var(--fill); border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5; margin: 0 0 12px; }
 .region-notice strong { font-weight: 600; }
 
@@ -337,7 +337,7 @@ footer strong { color: var(--text); font-weight: 600; }
       <a href="/ebook-template-profit">Ebook &amp; template profit</a>
     </nav>
     <h1>Digital Product Platform Fee &amp; Net Payout Calculator</h1>
-    <p class="lede">Leaving Lemon Squeezy? Enter your price and monthly sales to see what you'd actually keep on 8 digital-product platforms — after platform fees, card processing and monthly plans. <span class="quiet">Fees verified December 2026.</span></p>
+    <p class="lede">Leaving Lemon Squeezy? Enter your price and monthly sales to see what you'd actually keep on 10 digital-product platforms — after platform fees, card processing and monthly plans. Filter by seller country to rank Korea-eligible merchant-of-record alternatives. <span class="quiet">Fees verified December 2026.</span></p>
   </header>
 
   <div class="layout">
@@ -394,7 +394,7 @@ footer strong { color: var(--text); font-weight: 600; }
         </div>
       </div>
 
-      <p class="hint">Modeled on US merchant, USD rates. The international share adds the 1.5% card surcharge on platforms that charge one (systeme.io, Payhip, Stripe Managed Payments and Lemon Squeezy). Refunded sales are treated as not collected.</p>
+      <p class="hint">Modeled on US merchant, USD rates. The international share adds the 1.5% card surcharge on platforms that charge one (systeme.io, Payhip, Polar, Dodo Payments, Stripe Managed Payments and Lemon Squeezy). Refunded sales are treated as not collected.</p>
     </section>
 
     <div class="results">
