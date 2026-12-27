@@ -318,6 +318,19 @@ footer strong { color: var(--text); font-weight: 600; }
   font: 500 12px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   white-space: pre-wrap; word-break: break-word; overflow-x: auto;
 }
+/* deadline banner (dated migration notices — Lemon Squeezy, Thinkific) */
+.deadline-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin: 0 0 16px; padding: 12px 16px; border-radius: var(--r-sm);
+  background: var(--warn-bg); border-left: 3px solid var(--warn-bar);
+  font-size: 13.5px; line-height: 1.5;
+}
+.deadline-banner p { margin: 0; flex: 1 1 320px; max-width: 78ch; }
+.deadline-banner strong { font-weight: 700; }
+.deadline-banner a { text-underline-offset: 2px; }
+.deadline-banner .btn { flex: 0 0 auto; min-height: 40px; }
+.deadline-banner .deadline-src { flex: 1 1 100%; font-size: 12px; color: var(--quiet); }
+@media (max-width: 560px) { .deadline-banner { padding: 11px 13px; } }
 </style>
 </head>
 <body>
@@ -340,8 +353,13 @@ footer strong { color: var(--text); font-weight: 600; }
     <p class="lede">Leaving Lemon Squeezy? Enter your price and monthly sales to see what you'd actually keep on 10 digital-product platforms — after platform fees, card processing and monthly plans. Filter by seller country to rank Korea-eligible merchant-of-record alternatives. <span class="quiet">Fees verified December 2026.</span></p>
   </header>
 
+  <section class="deadline-banner" aria-label="Lemon Squeezy migration deadline">
+    <p><strong>Lemon Squeezy stops processing payments on Mar 31, 2027 — migrate by mid-January.</strong> <a href="/?region=kr#compare">Compare your net payout on 6 Korea-eligible merchant-of-record platforms →</a></p>
+    <a class="btn btn-key" href="/?region=kr#compare">Check my net payout after migration</a>
+  </section>
+
   <div class="layout">
-    <section class="card inputs" aria-labelledby="inputsTitle">
+    <section class="card inputs" id="compare" aria-labelledby="inputsTitle">
       <h2 class="card-title" id="inputsTitle">Your numbers</h2>
 
       <div class="field">
@@ -504,7 +522,7 @@ footer strong { color: var(--text); font-weight: 600; }
         <h3>systeme.io</h3>
         <p class="alt-fee">0% platform fee on every plan (Free included) · 2.9% + $0.30 Stripe/PayPal processing</p>
         <p class="alt-desc">Funnels, online courses, email marketing and a built-in affiliate program. Paid plans ($17–$97/mo) add contacts and features — the 0% transaction fee stays.</p>
-        <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
+        <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" data-affiliate="systeme.io" data-source="creator-fee-calculator-index" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
       </article>
       <!-- TODO: replace with PartnerStack Kit affiliate link -->
       <article class="card alt">
@@ -635,13 +653,13 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose privacy" id="privacy" aria-labelledby="privacyTitle">
     <h2 id="privacyTitle">Privacy policy</h2>
-    <p class="quiet small">Last updated: December 20, 2026</p>
+    <p class="quiet small">Last updated: December 27, 2026</p>
     <p>StackFee Creator Fee Calculator is a free, static information page. You do not need an account, and we do not ask you for personal information to use it.</p>
     <h3>What this site collects</h3>
     <p><strong>Calculator inputs stay in your browser.</strong> The prices, sales and other figures you enter are calculated on your device and are not sent to us.</p>
     <p><strong>Local storage.</strong> To remember the inputs and toggles you last used, this page saves them in your browser's local storage (keys prefixed <code>cfc_</code>). That data stays on your device, is not a cookie, and is not sent to us. Clearing your browser storage removes it.</p>
     <p><strong>Hosting logs.</strong> This site is hosted on Vercel, which processes standard technical request data (such as IP address, browser type and pages requested) to deliver the page and protect the service from abuse. We do not use these logs to identify individual visitors.</p>
-    <p><strong>No analytics or advertising cookies.</strong> This site sets no cookies of its own and runs no third-party analytics, advertising, retargeting or social tracking technology.</p>
+    <p><strong>Cookieless, privacy-friendly analytics.</strong> This site uses <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener">Vercel Web Analytics</a>, a built-in feature of our host Vercel. It sets no cookies, writes nothing to your device and stores only anonymous, aggregated data (page path, referring site, approximate country, device type, browser and time of visit); visitors are counted with a one-way hash of the request that changes every 24 hours, so you cannot be tracked across days or websites. We use it only to see which pages are visited. When you click a link marked as an affiliate link, the page records a click event with the platform name and the page slug (no personal information). We run no advertising, retargeting or social tracking technology.</p>
     <h3>Cookies and third-party technology from affiliate links</h3>
     <p>Some outbound links on this page are affiliate links (currently the systeme.io links, marked <code>rel="sponsored"</code>). If you click one, systeme.io and the services that track the referral may place a cookie or similar third-party technology in your browser to record that you came from this site and, if you sign up, to credit the referral. That cookie is set by the partner, not by this site; what you submit on systeme.io's site is governed by <a href="https://systeme.io/privacy-policy" target="_blank" rel="noopener">systeme.io's privacy policy</a>.</p>
     <p>You can stop or remove these cookies at any time: block third-party cookies or clear cookies in your browser settings, use a private browsing window, or use your browser's cookie controls. Blocking cookies does not stop the link from opening the partner's site — you can still visit systeme.io directly.</p>
@@ -831,6 +849,11 @@ footer strong { color: var(--text); font-weight: 600; }
       var rg = localStorage.getItem(STORE.region);
       if (rg === 'us' || rg === 'kr' || rg === 'global') state.region = rg;
     } catch (e) { /* storage unavailable: defaults stand */ }
+    // Deep link: /?region=kr (or us / global) pre-selects the seller country for this visit (not saved).
+    try {
+      var q = new URLSearchParams(location.search).get('region');
+      if (q === 'us' || q === 'kr' || q === 'global') state.region = q;
+    } catch (e) { /* ignore */ }
   }
 
   function saveKey(k) {
@@ -1216,5 +1239,6 @@ footer strong { color: var(--text); font-weight: 600; }
   refreshPreview();
 })();
 </script>
+<script src="assets/track.js" defer></script>
 </body>
 </html>

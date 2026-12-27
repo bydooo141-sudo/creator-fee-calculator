@@ -270,6 +270,19 @@ footer strong { color: var(--text); font-weight: 600; }
   .topnav a { min-height: 34px; padding: 0 10px; font-size: 12.5px; }
 }
 
+/* deadline banner (dated migration notices — Lemon Squeezy, Thinkific) */
+.deadline-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin: 0 0 16px; padding: 12px 16px; border-radius: var(--r-sm);
+  background: var(--warn-bg); border-left: 3px solid var(--warn-bar);
+  font-size: 13.5px; line-height: 1.5;
+}
+.deadline-banner p { margin: 0; flex: 1 1 320px; max-width: 78ch; }
+.deadline-banner strong { font-weight: 700; }
+.deadline-banner a { text-underline-offset: 2px; }
+.deadline-banner .btn { flex: 0 0 auto; min-height: 40px; }
+.deadline-banner .deadline-src { flex: 1 1 100%; font-size: 12px; color: var(--quiet); }
+@media (max-width: 560px) { .deadline-banner { padding: 11px 13px; } }
 </style>
 </head>
 <body>
@@ -293,7 +306,7 @@ footer strong { color: var(--text); font-weight: 600; }
   </header>
 
   <div class="layout">
-    <section class="card inputs" aria-labelledby="inputsTitle">
+    <section class="card inputs" id="compare" aria-labelledby="inputsTitle">
       <h2 class="card-title" id="inputsTitle">Your numbers</h2>
 
       <div class="field">
@@ -410,13 +423,17 @@ footer strong { color: var(--text); font-weight: 600; }
   <section class="prose" aria-labelledby="altTitle">
     <h2 id="altTitle">Course &amp; membership platforms at a glance</h2>
     <p>Fee structures below are the same ones the calculator uses, checked in December 2026 against each provider's own pricing page. Monthly prices are shown first; annual billing usually saves two months or about 20–25%.</p>
-    <p><strong>Update — Thinkific Free accounts change on December 31, 2026:</strong> Thinkific's Free accounts become limited to retaining content and customer data. New students can't sign up or buy, and owners can't create, edit, publish or export content (existing students keep access for 60 days; owners can still log in and see payout and tax records). The Basic plan closed to new customers on November 1, 2026. If you're on Thinkific Free, export your content before December 31 or move to a paid plan — which is why this calculator compares only Thinkific's Start ($109/mo, $82/mo billed yearly), Grow and Expand plans. <a href="https://support.thinkific.com/hc/en-us/articles/44783822637719-Changes-to-Free-Accounts-FAQ" target="_blank" rel="noopener">Thinkific: Changes to Free Accounts FAQ</a></p>
+    <div class="deadline-banner" role="note">
+      <p><strong>Thinkific Free accounts change Dec 31, 2026:</strong> no new sales, editing or export after that date. <a href="#compare">See what Thinkific Start ($109/mo · $82 annual) vs Skool vs systeme.io leaves you →</a></p>
+      <a class="btn btn-key" href="#compare">Compare course platforms</a>
+      <p class="deadline-src">What changes: Thinkific's Free accounts become limited to retaining content and customer data. New students can't sign up or buy, and owners can't create, edit, publish or export content (existing students keep access for 60 days; owners can still log in and see payout and tax records). The Basic plan closed to new customers on November 1, 2026. If you're on Thinkific Free, export your content before December 31 or move to a paid plan — which is why this calculator compares only Thinkific's Start ($109/mo, $82/mo billed yearly), Grow and Expand plans. <a href="https://support.thinkific.com/hc/en-us/articles/44783822637719-Changes-to-Free-Accounts-FAQ" target="_blank" rel="noopener">Thinkific: Changes to Free Accounts FAQ</a></p>
+    </div>
     <div class="cards-grid">
       <article class="card alt">
         <h3>systeme.io</h3>
         <p class="alt-fee">0% transaction fee on every plan · Free $0 · Startup $17 · Webinar $47 · Unlimited $97 /mo · Stripe/PayPal 2.9% + $0.30</p>
         <p class="alt-desc">Online courses, funnels, email marketing and a built-in affiliate program. The Free plan covers 2,000 contacts, 1 course and $10,000 in lifetime sales; paid plans keep the 0% transaction fee.</p>
-        <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
+        <a class="btn btn-key" href="https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f" data-affiliate="systeme.io" data-source="creator-fee-calculator-course-calculator" target="_blank" rel="sponsored noopener">Visit systeme.io</a>
       </article>
       <article class="card alt">
         <h3>Teachable</h3>
@@ -511,13 +528,13 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose privacy" id="privacy" aria-labelledby="privacyTitle">
     <h2 id="privacyTitle">Privacy policy</h2>
-    <p class="quiet small">Last updated: December 20, 2026</p>
+    <p class="quiet small">Last updated: December 27, 2026</p>
     <p>StackFee Creator Fee Calculator is a free, static information page. You do not need an account, and we do not ask you for personal information to use it.</p>
     <h3>What this site collects</h3>
     <p><strong>Calculator inputs stay in your browser.</strong> The prices, sales and other figures you enter are calculated on your device and are not sent to us.</p>
     <p><strong>Local storage.</strong> To remember the inputs and toggles you last used, this page saves them in your browser's local storage (keys prefixed <code>ccc_</code>). That data stays on your device, is not a cookie, and is not sent to us. Clearing your browser storage removes it.</p>
     <p><strong>Hosting logs.</strong> This site is hosted on Vercel, which processes standard technical request data (such as IP address, browser type and pages requested) to deliver the page and protect the service from abuse. We do not use these logs to identify individual visitors.</p>
-    <p><strong>No analytics or advertising cookies.</strong> This site sets no cookies of its own and runs no third-party analytics, advertising, retargeting or social tracking technology.</p>
+    <p><strong>Cookieless, privacy-friendly analytics.</strong> This site uses <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener">Vercel Web Analytics</a>, a built-in feature of our host Vercel. It sets no cookies, writes nothing to your device and stores only anonymous, aggregated data (page path, referring site, approximate country, device type, browser and time of visit); visitors are counted with a one-way hash of the request that changes every 24 hours, so you cannot be tracked across days or websites. We use it only to see which pages are visited. When you click a link marked as an affiliate link, the page records a click event with the platform name and the page slug (no personal information). We run no advertising, retargeting or social tracking technology.</p>
     <h3>Cookies and third-party technology from affiliate links</h3>
     <p>Some outbound links on this page are affiliate links (currently the systeme.io links, marked <code>rel="sponsored"</code>). If you click one, systeme.io and the services that track the referral may place a cookie or similar third-party technology in your browser to record that you came from this site and, if you sign up, to credit the referral. That cookie is set by the partner, not by this site; what you submit on systeme.io's site is governed by <a href="https://systeme.io/privacy-policy" target="_blank" rel="noopener">systeme.io's privacy policy</a>.</p>
     <p>You can stop or remove these cookies at any time: block third-party cookies or clear cookies in your browser settings, use a private browsing window, or use your browser's cookie controls. Blocking cookies does not stop the link from opening the partner's site — you can still visit systeme.io directly.</p>
@@ -977,5 +994,6 @@ footer strong { color: var(--text); font-weight: 600; }
   }
 })();
 </script>
+<script src="assets/track.js" defer></script>
 </body>
 </html>
