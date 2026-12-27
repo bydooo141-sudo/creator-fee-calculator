@@ -7,6 +7,7 @@ The homepage calculator has a **Seller country / payout region** control. On *So
 - **Live tool:** static site, no build step, no external requests (inline CSS & JS in `index.html`)
 - **Fees verified:** December 2026 (MoR alternatives and Korea payout eligibility: December 20, 2026)
 - **Pre-rendered defaults:** each page's default KPI values, tables and charts are written into the static HTML by `scripts/prerender.py` (run after any calculator change; `--check` verifies sync).
+- **Affiliate click measurement:** every systeme.io CTA points to `/go/systeme/<page>`, a static first-party redirect page on this domain — Vercel Hobby Web Analytics counts it in the Pages report (cookie-free), then the visitor is forwarded to `https://systeme.io/?sa=…` exactly as before. `/go/` is `noindex, nofollow` and disallowed in `robots.txt`; it is not in `sitemap.xml`.
 
 ## Files
 
@@ -25,8 +26,10 @@ The homepage calculator has a **Seller country / payout region** control. On *So
 | `embed.html` | Lightweight, responsive iframe widget (`/embed`) — same fee math, no header/FAQ/footer, bottom attribution bar. Query params: `price`, `sales` (alias `units`), `intl`, `refund`, `gumroad=direct|discover` (e.g. `/embed?price=49&sales=20`). `noindex`, sends `stackfee-embed-height` postMessage so the host snippet can auto-resize the iframe. |
 | `sitemap.xml` | All 10 calculator URLs for search engines |
 | `vercel.json` | Clean URLs, security headers and cache headers for Vercel. `/((?!embed).*)` keeps `X-Frame-Options: SAMEORIGIN`; `/embed` omits it and sends `Content-Security-Policy: frame-ancestors *` so the widget can be iframed on other sites |
-| `robots.txt` | Allows all crawlers |
+| `robots.txt` | Allows all crawlers; disallows `/go/` redirect pages |
 | `scripts/prerender.py` | Pre-renders the default calculation results into the static HTML of all 10 pages (QuickJS + DOM stub; `--check` verifies the static HTML matches what JS computes on load) |
+| `scripts/build_go_redirects.py` · `scripts/affiliate_redirects.json` | Routes every `a[data-affiliate]` link through a static first-party `/go/systeme/<page>` redirect page; `--check` verifies affiliate hrefs, redirect pages, robots.txt and sitemap are in sync (idempotent — run after adding/changing an affiliate link) |
+| `go/systeme/*.html` | Generated redirect pages (`noindex, nofollow`): load `/_vercel/insights/script.js` so the visit is counted as a page view in Vercel Web Analytics, queue an `affiliate_redirect` event, then `location.replace()` to the exact original systeme.io affiliate URL (query `sa=` intact) after ~200 ms; `<meta http-equiv="refresh" content="1;url=…">` and a manual Continue link are the no-JS fallbacks |
 
 Each page is self-contained (inline CSS and JavaScript, no external requests) and shares the `.topnav` pill navigation linking all 10 calculators. Every page's footer links to `/#embedWidget`, the embed builder on the homepage. The copied embed snippet contains the `<iframe>` plus an external attribution line (`<p>… by <a href="https://creator-fee-calculator.vercel.app/?utm_source=embed" target="_blank" rel="noopener">StackFee</a></p>`) that sits outside the iframe on the host page.
 

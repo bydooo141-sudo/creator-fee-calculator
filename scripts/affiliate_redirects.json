@@ -1,0 +1,97 @@
+{
+  "site": "https://creator-fee-calculator.vercel.app",
+  "generator": "scripts/build_go_redirects.py",
+  "note": "Generated file. Do not edit by hand; run scripts/build_go_redirects.py.",
+  "redirects": {
+    "/go/systeme/coaching-platform-fees": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-coaching-platform-fees",
+      "page": "coaching-platform-fees.html",
+      "file": "go/systeme/coaching-platform-fees.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/course-calculator": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-course-calculator",
+      "page": "course-calculator.html",
+      "file": "go/systeme/course-calculator.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/ebook-template-profit": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-ebook-template-profit",
+      "page": "ebook-template-profit.html",
+      "file": "go/systeme/ebook-template-profit.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/email-list-cost": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-email-list-cost",
+      "page": "email-list-cost.html",
+      "file": "go/systeme/email-list-cost.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/etsy-vs-gumroad": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-etsy-vs-gumroad",
+      "page": "etsy-vs-gumroad.html",
+      "file": "go/systeme/etsy-vs-gumroad.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/home": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-index",
+      "page": "index.html",
+      "file": "go/systeme/home.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/newsletter-monetization": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-newsletter-monetization",
+      "page": "newsletter-monetization.html",
+      "file": "go/systeme/newsletter-monetization.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/patreon-vs-substack": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-patreon-vs-substack",
+      "page": "patreon-vs-substack.html",
+      "file": "go/systeme/patreon-vs-substack.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/shopify-vs-gumroad": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-shopify-vs-gumroad",
+      "page": "shopify-vs-gumroad.html",
+      "file": "go/systeme/shopify-vs-gumroad.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    },
+    "/go/systeme/stan-store-vs-beacons": {
+      "affiliate": "systeme.io",
+      "affiliate_slug": "systeme",
+      "label": "systeme.io",
+      "source": "creator-fee-calculator-stan-store-vs-beacons",
+      "page": "stan-store-vs-beacons.html",
+      "file": "go/systeme/stan-store-vs-beacons.html",
+      "target": "https://systeme.io/?sa=sa028915799462924d7a4216d8e2a5e2f144798d8f"
+    }
+  }
+}
